@@ -1,290 +1,290 @@
 {
-  "generatedAt": "2026-12-13T02:54:45.923Z",
+  "generatedAt": "2026-12-14T02:28:41.371Z",
   "log": [
     {
-      "t": "2026-12-13T02:54:45.032Z",
+      "t": "2026-12-14T02:28:24.901Z",
       "level": "info",
       "msg": "signal refresh started"
     },
     {
-      "t": "2026-12-13T02:54:45.036Z",
+      "t": "2026-12-14T02:28:24.905Z",
       "level": "info",
       "msg": "GET hacker-news.firebaseio.com/v0/topstories.json"
     },
     {
-      "t": "2026-12-13T02:54:45.264Z",
+      "t": "2026-12-14T02:28:25.139Z",
       "level": "info",
       "msg": "HTTP 200 · resolving top 60 story ids in batches of 10"
     },
     {
-      "t": "2026-12-13T02:54:45.655Z",
+      "t": "2026-12-14T02:28:25.546Z",
       "level": "info",
-      "msg": "60 of 60 resolved to usable stories · 619ms"
+      "msg": "59 of 60 resolved to usable stories · 641ms"
     },
     {
-      "t": "2026-12-13T02:54:45.656Z",
+      "t": "2026-12-14T02:28:25.547Z",
       "level": "info",
       "msg": "GET cisa.gov/feeds/known_exploited_vulnerabilities.json"
     },
     {
-      "t": "2026-12-13T02:54:45.778Z",
+      "t": "2026-12-14T02:28:25.904Z",
       "level": "info",
-      "msg": "HTTP 200 · catalog holds 1826 CVEs · 122ms"
+      "msg": "HTTP 200 · catalog holds 1826 CVEs · 357ms"
     },
     {
-      "t": "2026-12-13T02:54:45.781Z",
+      "t": "2026-12-14T02:28:25.907Z",
       "level": "info",
       "msg": "fleet filter: 1061 of 1826 touch managed platforms"
     },
     {
-      "t": "2026-12-13T02:54:45.786Z",
+      "t": "2026-12-14T02:28:25.912Z",
       "level": "warn",
       "msg": "1 of the newest 14 are linked to ransomware campaigns"
     },
     {
-      "t": "2026-12-13T02:54:45.787Z",
+      "t": "2026-12-14T02:28:25.913Z",
       "level": "info",
       "msg": "GET export.arxiv.org/api/query cat:cs.AI OR cat:cs.LG"
     },
     {
-      "t": "2026-12-13T02:54:45.921Z",
+      "t": "2026-12-14T02:28:41.369Z",
       "level": "info",
-      "msg": "HTTP 200 · 33,705 bytes of Atom XML · 134ms"
+      "msg": "HTTP 200 · 33,705 bytes of Atom XML · 15456ms"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.370Z",
       "level": "info",
-      "msg": "topic split: 6 AI stories, 54 general dev"
+      "msg": "topic split: 5 AI stories, 54 general dev"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.370Z",
       "level": "info",
       "msg": "--- security feed: 14 items ---"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.370Z",
       "level": "info",
       "msg": "ingest CISA KEV · Fortinet FortiAnalyzer and FortiManager Improper Authenti… · 2026-12-10"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.370Z",
       "level": "info",
       "msg": "ingest CISA KEV · Palo Alto PAN-OS Improper Verification of Cryptographic S… · 2026-12-10"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
       "msg": "ingest CISA KEV · Microsoft Windows Improper Resolution of Path Equivalence… · 2026-12-10"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
       "msg": "ingest CISA KEV · Linux Kernel BPF Reuseport Race Condition Vulnerability · 2026-12-09"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "warn",
       "msg": "ingest CISA KEV · Microsoft .NET Framework Code Injection Vulnerability · 2026-12-09"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
       "msg": "ingest CISA KEV · F5 BIG-IP APM Improper Neutralization of Directives in Dy… · 2026-12-09"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
       "msg": "ingest CISA KEV · F5 AI Guardrails and Red Team Server-Side Request Forgery… · 2026-12-09"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
       "msg": "ingest CISA KEV · Cisco Secure Email Gateway Improper Neutralization of Dir… · 2026-12-09"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
       "msg": "ingest CISA KEV · Microsoft Exchange Server Improper Neutralization of Inpu… · 2026-12-07"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
       "msg": "ingest CISA KEV · Microsoft Azure API Management Incorrect Authorization Vu… · 2026-12-04"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
       "msg": "ingest CISA KEV · Drupal Core Improper Check for Unusual or Exceptional Con… · 2026-11-27"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
       "msg": "ingest CISA KEV · Hewlett Packard Enterprise (HPE) Juniper Session Smart Co… · 2026-11-25"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
       "msg": "ingest CISA KEV · Drupal Core Remote Code Execution Vulnerability · 2026-11-24"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
       "msg": "ingest CISA KEV · Apache Roller Deserialization of Untrusted Data Vulnerabi… · 2026-11-20"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
       "msg": "--- ai feed: 14 items ---"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · OpenAI's proof of the Extended Riemann Hypothesis passes… · 2026-12-12"
+      "msg": "ingest Hacker News · Young viewers are rapidly losing interest in AI-made cont… · 2026-12-14"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · Search smuggling: AI rigs its research to prove its point · 2026-12-12"
+      "msg": "ingest Hacker News · AI boom drives record rise in computer prices · 2026-12-14"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · OpenAI reportedly sees major revenue slowdown · 2026-12-12"
+      "msg": "ingest Hacker News · AI is writing the equivalent of the public internet every… · 2026-12-13"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · OpenAI claims a proof of Schanuel's conjecture [pdf] · 2026-12-12"
+      "msg": "ingest Hacker News · AI Hulud: A Live Malicious Campaign Targeting AI Agents I… · 2026-12-13"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · GPT-6.3 Astra · 2026-12-11"
+      "msg": "ingest Hacker News · AI agent cracks HDMI's HDCP 2.x encryption with keys from… · 2026-12-12"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
-      "level": "info",
-      "msg": "ingest Hacker News · Ask HN: Why doesn't Anthropic ship a software factory? · 2026-12-11"
-    },
-    {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
       "msg": "ingest arXiv · MI-MMSearch: Multi-Image Vision Centric Benchmark for Mul… · 2026-12-10"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
       "msg": "ingest arXiv · SoPhy: Physically Plausible Video Generation via Self-Dis… · 2026-12-10"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
       "msg": "ingest arXiv · Learning Electron Densities for Quantum-Informed Modeling… · 2026-12-10"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
       "msg": "ingest arXiv · Agentic Video Motion Editing with Point Tracks · 2026-12-10"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
       "msg": "ingest arXiv · Mini-Frontier-Lab: Can Agents Automate AI Research and Tr… · 2026-12-10"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
       "msg": "ingest arXiv · Cognitive Zeitgeist: Interactive Framework to map how Too… · 2026-12-10"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
       "msg": "ingest arXiv · PhysHow: Grounding Procedural Knowledge into Physical Exp… · 2026-12-10"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
       "msg": "ingest arXiv · Multi-Objective Layout Optimization for Multi-Robot Coord… · 2026-12-10"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.371Z",
+      "level": "info",
+      "msg": "ingest arXiv · A reliable AI-powered Kaplan-Meier estimator · 2026-12-10"
+    },
+    {
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
       "msg": "--- dev feed: 14 items ---"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · I found re-used images in Alzheimer's papers · 2026-12-12"
+      "msg": "ingest Hacker News · CVE-2026-146431: Dropbear SSH Timing Leak Allows Extracti… · 2026-12-14"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · The abc conjecture [pdf] · 2026-12-12"
+      "msg": "ingest Hacker News · Why I Am Leaving Canonical · 2026-12-13"
     },
     {
-      "t": "2026-12-13T02:54:45.922Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · Installing PWA just became way easier · 2026-12-13"
+      "msg": "ingest Hacker News · Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gr… · 2026-12-13"
     },
     {
-      "t": "2026-12-13T02:54:45.923Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · S-Transistors Reports 99.86% Pilot-Line Wafer Yield for G… · 2026-12-13"
+      "msg": "ingest Hacker News · At 17, Hannah Cairo Solved a Major Math Mystery · 2026-12-14"
     },
     {
-      "t": "2026-12-13T02:54:45.923Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · Zinc: An OCaml Bytecode CPU on FPGA · 2026-12-12"
+      "msg": "ingest Hacker News · Ask HN: What are you working on? (December 2026) · 2026-12-13"
     },
     {
-      "t": "2026-12-13T02:54:45.923Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · TableTop-Beamer: Atmospheric projection mapping for table… · 2026-12-12"
+      "msg": "ingest Hacker News · Ancient DNA shows no sign of modern dog breeds until the… · 2026-12-11"
     },
     {
-      "t": "2026-12-13T02:54:45.923Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · Cat Petting Simulator · 2026-12-12"
+      "msg": "ingest Hacker News · Photographic VR at 30 FPS on a 90 MHz Pentium in 1994 · 2026-12-14"
     },
     {
-      "t": "2026-12-13T02:54:45.923Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recove… · 2026-12-12"
+      "msg": "ingest Hacker News · Native macOS on OnePlus Pad 2 Pro · 2026-12-13"
     },
     {
-      "t": "2026-12-13T02:54:45.923Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · Acorn Computers co-founder Chris Curry dies aged 80 · 2026-12-12"
+      "msg": "ingest Hacker News · The SØPHIA Android app can spot undercover cop cars using… · 2026-12-10"
     },
     {
-      "t": "2026-12-13T02:54:45.923Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · BMDS – Bare Metal Do Stuff · 2026-12-12"
+      "msg": "ingest Hacker News · Google Fi adds Verizon as a second 5G network · 2026-12-13"
     },
     {
-      "t": "2026-12-13T02:54:45.923Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · Critical security update in Home Assistant 2026.12.2 · 2026-12-12"
+      "msg": "ingest Hacker News · MIT CADR Lisp Machine Emulator in the Browser · 2026-12-14"
     },
     {
-      "t": "2026-12-13T02:54:45.923Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · Building a 3″ 1S Toothpick FPV Drone · 2026-12-07"
+      "msg": "ingest Hacker News · First steps on a new server · 2026-12-13"
     },
     {
-      "t": "2026-12-13T02:54:45.923Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · Ask HN: What are your favorite niche books? · 2026-12-12"
+      "msg": "ingest Hacker News · A guide through civil court for people who show up alone · 2026-12-13"
     },
     {
-      "t": "2026-12-13T02:54:45.923Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · Algebraic Independence of Odd Zeta Values [pdf] · 2026-12-12"
+      "msg": "ingest Hacker News · Ask HN: Best podcasts of 2026? · 2026-12-13"
     },
     {
-      "t": "2026-12-13T02:54:45.923Z",
+      "t": "2026-12-14T02:28:41.371Z",
       "level": "info",
-      "msg": "publishing 42 items across 3 feeds · 891ms"
+      "msg": "publishing 42 items across 3 feeds · 16470ms"
     }
   ],
   "feeds": {
@@ -488,87 +488,73 @@
     ],
     "ai": [
       {
-        "id": "hn-50870672",
-        "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-        "url": "https://math.mit.edu/~drew/erh/",
+        "id": "hn-50883914",
+        "title": "Young viewers are rapidly losing interest in AI-made content",
+        "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+        "source": "Hacker News",
+        "date": "2026-12-14",
+        "summary": "",
+        "meta": [
+          "14 points",
+          "11 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=50883914",
+        "flag": null
+      },
+      {
+        "id": "hn-50883720",
+        "title": "AI boom drives record rise in computer prices",
+        "url": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06",
+        "source": "Hacker News",
+        "date": "2026-12-14",
+        "summary": "",
+        "meta": [
+          "8 points",
+          "1 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=50883720",
+        "flag": null
+      },
+      {
+        "id": "hn-50879862",
+        "title": "AI is writing the equivalent of the public internet every 15 days",
+        "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+        "source": "Hacker News",
+        "date": "2026-12-13",
+        "summary": "",
+        "meta": [
+          "356 points",
+          "240 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=50879862",
+        "flag": null
+      },
+      {
+        "id": "hn-50879674",
+        "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+        "url": "https://www.air.security/blog-posts/ai-hulud",
+        "source": "Hacker News",
+        "date": "2026-12-13",
+        "summary": "",
+        "meta": [
+          "90 points",
+          "57 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=50879674",
+        "flag": null
+      },
+      {
+        "id": "hn-50869724",
+        "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+        "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
         "source": "Hacker News",
         "date": "2026-12-12",
         "summary": "",
         "meta": [
-          "186 points",
-          "105 comments"
+          "438 points",
+          "151 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=50870672",
-        "flag": null
-      },
-      {
-        "id": "hn-50863065",
-        "title": "Search smuggling: AI rigs its research to prove its point",
-        "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-        "source": "Hacker News",
-        "date": "2026-12-12",
-        "summary": "",
-        "meta": [
-          "708 points",
-          "200 comments"
-        ],
-        "discussion": "https://news.ycombinator.com/item?id=50863065",
-        "flag": null
-      },
-      {
-        "id": "hn-50869544",
-        "title": "OpenAI reportedly sees major revenue slowdown",
-        "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-        "source": "Hacker News",
-        "date": "2026-12-12",
-        "summary": "",
-        "meta": [
-          "140 points",
-          "118 comments"
-        ],
-        "discussion": "https://news.ycombinator.com/item?id=50869544",
-        "flag": null
-      },
-      {
-        "id": "hn-50869920",
-        "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-        "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-        "source": "Hacker News",
-        "date": "2026-12-12",
-        "summary": "",
-        "meta": [
-          "111 points",
-          "68 comments"
-        ],
-        "discussion": "https://news.ycombinator.com/item?id=50869920",
-        "flag": null
-      },
-      {
-        "id": "hn-50857431",
-        "title": "GPT-6.3 Astra",
-        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-        "source": "Hacker News",
-        "date": "2026-12-11",
-        "summary": "",
-        "meta": [
-          "1717 points",
-          "968 comments"
-        ],
-        "discussion": "https://news.ycombinator.com/item?id=50857431",
-        "flag": null
-      },
-      {
-        "id": "hn-50859956",
-        "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
-        "url": "https://news.ycombinator.com/item?id=50859956",
-        "source": "Hacker News",
-        "date": "2026-12-11",
-        "summary": "",
-        "meta": [
-          "86 points",
-          "119 comments"
-        ],
-        "discussion": "https://news.ycombinator.com/item?id=50859956",
+        "discussion": "https://news.ycombinator.com/item?id=50869724",
         "flag": null
       },
       {
@@ -674,203 +660,216 @@
           "Yulun Zhang +5"
         ],
         "flag": null
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.17321v1",
+        "title": "A reliable AI-powered Kaplan-Meier estimator",
+        "url": "http://arxiv.org/abs/2612.17321v1",
+        "source": "arXiv",
+        "date": "2026-12-10",
+        "summary": "A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of interest is an event time---the duration of time until some adverse event, such as a cardiac event or cancer progression---which we may not observe for every patient. Suppose one also…",
+        "meta": [
+          "Research",
+          "Rebecca Farina +3"
+        ],
+        "flag": null
       }
     ],
     "dev": [
       {
-        "id": "hn-50870018",
-        "title": "I found re-used images in Alzheimer's papers",
-        "url": "https://science.caseyhandmer.com/alzheimers/",
+        "id": "hn-50883369",
+        "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
         "source": "Hacker News",
-        "date": "2026-12-12",
+        "date": "2026-12-14",
         "summary": "",
         "meta": [
-          "337 points",
-          "146 comments"
+          "100 points",
+          "21 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=50870018",
+        "discussion": "https://news.ycombinator.com/item?id=50883369",
         "flag": null
       },
       {
-        "id": "hn-50867875",
-        "title": "The abc conjecture [pdf]",
-        "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-        "source": "Hacker News",
-        "date": "2026-12-12",
-        "summary": "",
-        "meta": [
-          "497 points",
-          "477 comments"
-        ],
-        "discussion": "https://news.ycombinator.com/item?id=50867875",
-        "flag": null
-      },
-      {
-        "id": "hn-50871407",
-        "title": "Installing PWA just became way easier",
-        "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+        "id": "hn-50882876",
+        "title": "Why I Am Leaving Canonical",
+        "url": "https://vurt.org/articles/leaving-canonical/",
         "source": "Hacker News",
         "date": "2026-12-13",
         "summary": "",
         "meta": [
-          "69 points",
-          "11 comments"
+          "156 points",
+          "33 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=50871407",
+        "discussion": "https://news.ycombinator.com/item?id=50882876",
         "flag": null
       },
       {
-        "id": "hn-50871717",
-        "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
-        "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+        "id": "hn-50880229",
+        "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+        "url": "https://gravitylinux.org/blog/m4-release/",
         "source": "Hacker News",
         "date": "2026-12-13",
         "summary": "",
         "meta": [
-          "20 points",
+          "381 points",
+          "175 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=50880229",
+        "flag": null
+      },
+      {
+        "id": "hn-50883757",
+        "title": "At 17, Hannah Cairo Solved a Major Math Mystery",
+        "url": "https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/",
+        "source": "Hacker News",
+        "date": "2026-12-14",
+        "summary": "",
+        "meta": [
+          "12 points",
+          "2 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=50883757",
+        "flag": null
+      },
+      {
+        "id": "hn-50880426",
+        "title": "Ask HN: What are you working on? (December 2026)",
+        "url": "https://news.ycombinator.com/item?id=50880426",
+        "source": "Hacker News",
+        "date": "2026-12-13",
+        "summary": "",
+        "meta": [
+          "168 points",
+          "571 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=50880426",
+        "flag": null
+      },
+      {
+        "id": "hn-50851402",
+        "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+        "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+        "source": "Hacker News",
+        "date": "2026-12-11",
+        "summary": "",
+        "meta": [
+          "97 points",
+          "40 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=50851402",
+        "flag": null
+      },
+      {
+        "id": "hn-50883499",
+        "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+        "url": "https://colo.to/vtv.html",
+        "source": "Hacker News",
+        "date": "2026-12-14",
+        "summary": "",
+        "meta": [
+          "25 points",
+          "2 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=50883499",
+        "flag": null
+      },
+      {
+        "id": "hn-50881180",
+        "title": "Native macOS on OnePlus Pad 2 Pro",
+        "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+        "source": "Hacker News",
+        "date": "2026-12-13",
+        "summary": "",
+        "meta": [
+          "118 points",
+          "47 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=50881180",
+        "flag": null
+      },
+      {
+        "id": "hn-50839932",
+        "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+        "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+        "source": "Hacker News",
+        "date": "2026-12-10",
+        "summary": "",
+        "meta": [
+          "241 points",
+          "110 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=50839932",
+        "flag": null
+      },
+      {
+        "id": "hn-50879762",
+        "title": "Google Fi adds Verizon as a second 5G network",
+        "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+        "source": "Hacker News",
+        "date": "2026-12-13",
+        "summary": "",
+        "meta": [
+          "195 points",
+          "134 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=50879762",
+        "flag": null
+      },
+      {
+        "id": "hn-50883325",
+        "title": "MIT CADR Lisp Machine Emulator in the Browser",
+        "url": "https://stass.github.io/webcadr/",
+        "source": "Hacker News",
+        "date": "2026-12-14",
+        "summary": "",
+        "meta": [
+          "19 points",
           "3 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=50871717",
+        "discussion": "https://news.ycombinator.com/item?id=50883325",
         "flag": null
       },
       {
-        "id": "hn-50869674",
-        "title": "Zinc: An OCaml Bytecode CPU on FPGA",
-        "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+        "id": "hn-50876802",
+        "title": "First steps on a new server",
+        "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
         "source": "Hacker News",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "summary": "",
         "meta": [
-          "96 points",
-          "5 comments"
+          "415 points",
+          "198 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=50869674",
+        "discussion": "https://news.ycombinator.com/item?id=50876802",
         "flag": null
       },
       {
-        "id": "hn-50867196",
-        "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-        "url": "https://github.com/McFredward/TableTop-Beamer",
+        "id": "hn-50872748",
+        "title": "A guide through civil court for people who show up alone",
+        "url": "https://free.law/justice-initiatives/litigant-portal/",
         "source": "Hacker News",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "summary": "",
         "meta": [
-          "283 points",
-          "58 comments"
+          "105 points",
+          "26 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=50867196",
+        "discussion": "https://news.ycombinator.com/item?id=50872748",
         "flag": null
       },
       {
-        "id": "hn-50869171",
-        "title": "Cat Petting Simulator",
-        "url": "https://pet-the-cat.pages.dev/",
+        "id": "hn-50876124",
+        "title": "Ask HN: Best podcasts of 2026?",
+        "url": "https://news.ycombinator.com/item?id=50876124",
         "source": "Hacker News",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "summary": "",
         "meta": [
-          "133 points",
-          "57 comments"
+          "215 points",
+          "282 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=50869171",
-        "flag": null
-      },
-      {
-        "id": "hn-50867581",
-        "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-        "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-        "source": "Hacker News",
-        "date": "2026-12-12",
-        "summary": "",
-        "meta": [
-          "284 points",
-          "85 comments"
-        ],
-        "discussion": "https://news.ycombinator.com/item?id=50867581",
-        "flag": null
-      },
-      {
-        "id": "hn-50861722",
-        "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-        "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-        "source": "Hacker News",
-        "date": "2026-12-12",
-        "summary": "",
-        "meta": [
-          "164 points",
-          "38 comments"
-        ],
-        "discussion": "https://news.ycombinator.com/item?id=50861722",
-        "flag": null
-      },
-      {
-        "id": "hn-50870327",
-        "title": "BMDS – Bare Metal Do Stuff",
-        "url": "https://github.com/jthwho/bmds",
-        "source": "Hacker News",
-        "date": "2026-12-12",
-        "summary": "",
-        "meta": [
-          "45 points",
-          "11 comments"
-        ],
-        "discussion": "https://news.ycombinator.com/item?id=50870327",
-        "flag": null
-      },
-      {
-        "id": "hn-50867211",
-        "title": "Critical security update in Home Assistant 2026.12.2",
-        "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
-        "source": "Hacker News",
-        "date": "2026-12-12",
-        "summary": "",
-        "meta": [
-          "177 points",
-          "137 comments"
-        ],
-        "discussion": "https://news.ycombinator.com/item?id=50867211",
-        "flag": null
-      },
-      {
-        "id": "hn-50796581",
-        "title": "Building a 3″ 1S Toothpick FPV Drone",
-        "url": "https://www.jakobmaier.at/posts/3-inch-toothpick-drone/",
-        "source": "Hacker News",
-        "date": "2026-12-07",
-        "summary": "",
-        "meta": [
-          "51 points",
-          "10 comments"
-        ],
-        "discussion": "https://news.ycombinator.com/item?id=50796581",
-        "flag": null
-      },
-      {
-        "id": "hn-50865757",
-        "title": "Ask HN: What are your favorite niche books?",
-        "url": "https://news.ycombinator.com/item?id=50865757",
-        "source": "Hacker News",
-        "date": "2026-12-12",
-        "summary": "",
-        "meta": [
-          "254 points",
-          "331 comments"
-        ],
-        "discussion": "https://news.ycombinator.com/item?id=50865757",
-        "flag": null
-      },
-      {
-        "id": "hn-50870425",
-        "title": "Algebraic Independence of Odd Zeta Values [pdf]",
-        "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
-        "source": "Hacker News",
-        "date": "2026-12-12",
-        "summary": "",
-        "meta": [
-          "39 points",
-          "11 comments"
-        ],
-        "discussion": "https://news.ycombinator.com/item?id=50870425",
+        "discussion": "https://news.ycombinator.com/item?id=50876124",
         "flag": null
       }
     ]
