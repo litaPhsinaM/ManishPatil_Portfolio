@@ -1,294 +1,425 @@
 {
-  "generatedAt": "2026-12-16T05:01:49.195Z",
+  "generatedAt": "2026-12-16T20:17:51.371Z",
   "log": [
     {
-      "t": "2026-12-16T05:01:48.186Z",
+      "t": "2026-12-16T20:17:38.061Z",
       "level": "info",
       "msg": "signal refresh started"
     },
     {
-      "t": "2026-12-16T05:01:48.191Z",
+      "t": "2026-12-16T20:17:38.064Z",
       "level": "info",
       "msg": "GET hacker-news.firebaseio.com/v0/topstories.json"
     },
     {
-      "t": "2026-12-16T05:01:48.376Z",
+      "t": "2026-12-16T20:17:38.246Z",
       "level": "info",
       "msg": "HTTP 200 · resolving top 60 story ids in batches of 10"
     },
     {
-      "t": "2026-12-16T05:01:48.742Z",
+      "t": "2026-12-16T20:17:38.668Z",
       "level": "info",
-      "msg": "60 of 60 resolved to usable stories · 551ms"
+      "msg": "59 of 60 resolved to usable stories · 604ms"
     },
     {
-      "t": "2026-12-16T05:01:48.743Z",
+      "t": "2026-12-16T20:17:38.669Z",
       "level": "info",
       "msg": "GET cisa.gov/feeds/known_exploited_vulnerabilities.json"
     },
     {
-      "t": "2026-12-16T05:01:48.977Z",
+      "t": "2026-12-16T20:17:38.832Z",
       "level": "info",
-      "msg": "HTTP 200 · catalog holds 1828 CVEs · 234ms"
+      "msg": "HTTP 200 · catalog holds 1849 CVEs · 163ms"
     },
     {
-      "t": "2026-12-16T05:01:48.981Z",
+      "t": "2026-12-16T20:17:38.835Z",
       "level": "info",
-      "msg": "fleet filter: 1062 of 1828 touch managed platforms"
+      "msg": "fleet filter: 1071 of 1849 touch managed platforms"
     },
     {
-      "t": "2026-12-16T05:01:48.990Z",
-      "level": "warn",
-      "msg": "1 of the newest 14 are linked to ransomware campaigns"
-    },
-    {
-      "t": "2026-12-16T05:01:48.991Z",
+      "t": "2026-12-16T20:17:38.841Z",
       "level": "info",
       "msg": "GET export.arxiv.org/api/query cat:cs.AI OR cat:cs.LG"
     },
     {
-      "t": "2026-12-16T05:01:49.191Z",
-      "level": "info",
-      "msg": "HTTP 200 · 31,617 bytes of Atom XML · 200ms"
+      "t": "2026-12-16T20:17:39.018Z",
+      "level": "warn",
+      "msg": "arxiv attempt 1 failed (https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.LG&sortBy=submittedDate&sortOrder=descending&max_results=12 responded 429), backing off 4s"
     },
     {
-      "t": "2026-12-16T05:01:49.193Z",
-      "level": "info",
-      "msg": "topic split: 10 AI stories, 50 general dev"
+      "t": "2026-12-16T20:17:43.186Z",
+      "level": "warn",
+      "msg": "arxiv attempt 2 failed (https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.LG&sortBy=submittedDate&sortOrder=descending&max_results=12 responded 429), backing off 8s"
     },
     {
-      "t": "2026-12-16T05:01:49.193Z",
+      "t": "2026-12-16T20:17:51.370Z",
+      "level": "error",
+      "msg": "arxiv unreachable: https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.LG&sortBy=submittedDate&sortOrder=descending&max_results=12 responded 429"
+    },
+    {
+      "t": "2026-12-16T20:17:51.371Z",
+      "level": "info",
+      "msg": "topic split: 16 AI stories, 43 general dev"
+    },
+    {
+      "t": "2026-12-16T20:17:51.371Z",
       "level": "info",
       "msg": "--- security feed: 14 items ---"
     },
     {
-      "t": "2026-12-16T05:01:49.193Z",
+      "t": "2026-12-16T20:17:51.371Z",
+      "level": "info",
+      "msg": "ingest CISA KEV · Apple Multiple Products Out-of-Bounds Write Vulnerability · 2026-12-16"
+    },
+    {
+      "t": "2026-12-16T20:17:51.371Z",
+      "level": "info",
+      "msg": "ingest CISA KEV · Apple Multiple Products Out-of-Bounds Write Vulnerability · 2026-12-16"
+    },
+    {
+      "t": "2026-12-16T20:17:51.371Z",
+      "level": "info",
+      "msg": "ingest CISA KEV · Google Chromium Out-of-Bounds Write Vulnerability · 2026-12-16"
+    },
+    {
+      "t": "2026-12-16T20:17:51.371Z",
+      "level": "info",
+      "msg": "ingest CISA KEV · F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability · 2026-12-16"
+    },
+    {
+      "t": "2026-12-16T20:17:51.371Z",
+      "level": "info",
+      "msg": "ingest CISA KEV · Apache HTTP Server Improper Encoding or Escaping of Outpu… · 2026-12-16"
+    },
+    {
+      "t": "2026-12-16T20:17:51.371Z",
+      "level": "info",
+      "msg": "ingest CISA KEV · Apache Tomcat Improper Input Validation Vulnerability · 2026-12-16"
+    },
+    {
+      "t": "2026-12-16T20:17:51.371Z",
+      "level": "info",
+      "msg": "ingest CISA KEV · Zyxel Multiple Firewalls Improper Authentication Vulnerab… · 2026-12-16"
+    },
+    {
+      "t": "2026-12-16T20:17:51.371Z",
+      "level": "info",
+      "msg": "ingest CISA KEV · Fortinet FortiWeb Path Traversal Vulnerability · 2026-12-16"
+    },
+    {
+      "t": "2026-12-16T20:17:51.371Z",
+      "level": "info",
+      "msg": "ingest CISA KEV · Cisco Secure Firewall Adaptive Security Appliance (ASA) S… · 2026-12-16"
+    },
+    {
+      "t": "2026-12-16T20:17:51.371Z",
       "level": "info",
       "msg": "ingest CISA KEV · Broadcom VMware vCenter Server Improper Authentication Vu… · 2026-12-15"
     },
     {
-      "t": "2026-12-16T05:01:49.193Z",
+      "t": "2026-12-16T20:17:51.371Z",
       "level": "info",
       "msg": "ingest CISA KEV · Fortinet FortiAnalyzer and FortiManager Improper Authenti… · 2026-12-10"
     },
     {
-      "t": "2026-12-16T05:01:49.193Z",
+      "t": "2026-12-16T20:17:51.371Z",
       "level": "info",
       "msg": "ingest CISA KEV · Palo Alto PAN-OS Improper Verification of Cryptographic S… · 2026-12-10"
     },
     {
-      "t": "2026-12-16T05:01:49.193Z",
+      "t": "2026-12-16T20:17:51.371Z",
       "level": "info",
       "msg": "ingest CISA KEV · Microsoft Windows Improper Resolution of Path Equivalence… · 2026-12-10"
     },
     {
-      "t": "2026-12-16T05:01:49.193Z",
+      "t": "2026-12-16T20:17:51.371Z",
       "level": "info",
       "msg": "ingest CISA KEV · Linux Kernel BPF Reuseport Race Condition Vulnerability · 2026-12-09"
     },
     {
-      "t": "2026-12-16T05:01:49.193Z",
-      "level": "warn",
-      "msg": "ingest CISA KEV · Microsoft .NET Framework Code Injection Vulnerability · 2026-12-09"
-    },
-    {
-      "t": "2026-12-16T05:01:49.194Z",
-      "level": "info",
-      "msg": "ingest CISA KEV · F5 BIG-IP APM Improper Neutralization of Directives in Dy… · 2026-12-09"
-    },
-    {
-      "t": "2026-12-16T05:01:49.194Z",
-      "level": "info",
-      "msg": "ingest CISA KEV · F5 AI Guardrails and Red Team Server-Side Request Forgery… · 2026-12-09"
-    },
-    {
-      "t": "2026-12-16T05:01:49.194Z",
-      "level": "info",
-      "msg": "ingest CISA KEV · Cisco Secure Email Gateway Improper Neutralization of Dir… · 2026-12-09"
-    },
-    {
-      "t": "2026-12-16T05:01:49.194Z",
-      "level": "info",
-      "msg": "ingest CISA KEV · Microsoft Exchange Server Improper Neutralization of Inpu… · 2026-12-07"
-    },
-    {
-      "t": "2026-12-16T05:01:49.194Z",
-      "level": "info",
-      "msg": "ingest CISA KEV · Microsoft Azure API Management Incorrect Authorization Vu… · 2026-12-04"
-    },
-    {
-      "t": "2026-12-16T05:01:49.194Z",
-      "level": "info",
-      "msg": "ingest CISA KEV · Drupal Core Improper Check for Unusual or Exceptional Con… · 2026-11-27"
-    },
-    {
-      "t": "2026-12-16T05:01:49.194Z",
-      "level": "info",
-      "msg": "ingest CISA KEV · Hewlett Packard Enterprise (HPE) Juniper Session Smart Co… · 2026-11-25"
-    },
-    {
-      "t": "2026-12-16T05:01:49.194Z",
-      "level": "info",
-      "msg": "ingest CISA KEV · Drupal Core Remote Code Execution Vulnerability · 2026-11-24"
-    },
-    {
-      "t": "2026-12-16T05:01:49.194Z",
+      "t": "2026-12-16T20:17:51.371Z",
       "level": "info",
       "msg": "--- ai feed: 14 items ---"
     },
     {
-      "t": "2026-12-16T05:01:49.194Z",
+      "t": "2026-12-16T20:17:51.371Z",
+      "level": "info",
+      "msg": "ingest Hacker News · Further theorems beyond the 41 dropped by Alpöge–Anon–Cla… · 2026-12-16"
+    },
+    {
+      "t": "2026-12-16T20:17:51.371Z",
+      "level": "info",
+      "msg": "ingest Hacker News · AI undermines decades of research on effective problem so… · 2026-12-16"
+    },
+    {
+      "t": "2026-12-16T20:17:51.371Z",
+      "level": "info",
+      "msg": "ingest Hacker News · Opensky – Open-source alternative to OpenAI Skydive · 2026-12-16"
+    },
+    {
+      "t": "2026-12-16T20:17:51.371Z",
+      "level": "info",
+      "msg": "ingest Hacker News · Allstate has been attacked almost continuously by AI tools · 2026-12-16"
+    },
+    {
+      "t": "2026-12-16T20:17:51.371Z",
+      "level": "info",
+      "msg": "ingest Hacker News · Gemini Titanium · 2026-12-16"
+    },
+    {
+      "t": "2026-12-16T20:17:51.371Z",
+      "level": "info",
+      "msg": "ingest Hacker News · Google to pay $1B, let schools opt out of AI mode in FTC… · 2026-12-16"
+    },
+    {
+      "t": "2026-12-16T20:17:51.371Z",
+      "level": "info",
+      "msg": "ingest Hacker News · Anthropic Economic Index report: Undercurrents · 2026-12-16"
+    },
+    {
+      "t": "2026-12-16T20:17:51.371Z",
+      "level": "info",
+      "msg": "ingest Hacker News · New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on ou… · 2026-12-16"
+    },
+    {
+      "t": "2026-12-16T20:17:51.371Z",
+      "level": "info",
+      "msg": "ingest Hacker News · $799-a-month water heater uses two RTX 4090s to heat your… · 2026-12-16"
+    },
+    {
+      "t": "2026-12-16T20:17:51.371Z",
       "level": "info",
       "msg": "ingest Hacker News · AI attack tools are making margin calls on tech debt · 2026-12-16"
     },
     {
-      "t": "2026-12-16T05:01:49.194Z",
+      "t": "2026-12-16T20:17:51.371Z",
+      "level": "info",
+      "msg": "ingest Hacker News · Ask HN: What happened to Anthropic's C compiler? · 2026-12-16"
+    },
+    {
+      "t": "2026-12-16T20:17:51.371Z",
       "level": "info",
       "msg": "ingest Hacker News · Way faster lossless compression with LLMs · 2026-12-16"
     },
     {
-      "t": "2026-12-16T05:01:49.194Z",
+      "t": "2026-12-16T20:17:51.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · GPT-6.3 Astra can guess your phone password from a video · 2026-12-16"
+      "msg": "ingest Hacker News · Ask HN: Why is there such glee for AI subsuming humanity? · 2026-12-16"
     },
     {
-      "t": "2026-12-16T05:01:49.194Z",
+      "t": "2026-12-16T20:17:51.371Z",
       "level": "info",
-      "msg": "ingest arXiv · TNT: A Channel-Agnostic Transformer for Joint Sleep Stagi… · 2026-12-15"
+      "msg": "ingest Hacker News · Gemini Decision 2 · 2026-12-15"
     },
     {
-      "t": "2026-12-16T05:01:49.194Z",
-      "level": "info",
-      "msg": "ingest arXiv · Resolving Rotational Ambiguity in JEPA World Models with… · 2026-12-15"
-    },
-    {
-      "t": "2026-12-16T05:01:49.194Z",
-      "level": "info",
-      "msg": "ingest arXiv · Memory-Enabled AI Agents Achieve Continual Improvement in… · 2026-12-15"
-    },
-    {
-      "t": "2026-12-16T05:01:49.194Z",
-      "level": "info",
-      "msg": "ingest arXiv · FIWARE-Based Internet of Robotic Things (IoRT) Platform f… · 2026-12-15"
-    },
-    {
-      "t": "2026-12-16T05:01:49.194Z",
-      "level": "info",
-      "msg": "ingest arXiv · The Shape of Sample Complexity in Bayesian Best-Arm Ident… · 2026-12-15"
-    },
-    {
-      "t": "2026-12-16T05:01:49.194Z",
-      "level": "info",
-      "msg": "ingest arXiv · Forgetting Is Affordable When Information Is Recoverable:… · 2026-12-15"
-    },
-    {
-      "t": "2026-12-16T05:01:49.194Z",
-      "level": "info",
-      "msg": "ingest arXiv · HROD: Hazard-Relevant Out-of-Distribution Detection via S… · 2026-12-15"
-    },
-    {
-      "t": "2026-12-16T05:01:49.194Z",
-      "level": "info",
-      "msg": "ingest arXiv · Plann3r: Predicting Planning Costs Grounded in 3D · 2026-12-15"
-    },
-    {
-      "t": "2026-12-16T05:01:49.194Z",
-      "level": "info",
-      "msg": "ingest arXiv · Hidden Confidence: Certified LLM Judgment via Adaptive Re… · 2026-12-15"
-    },
-    {
-      "t": "2026-12-16T05:01:49.194Z",
-      "level": "info",
-      "msg": "ingest arXiv · Smoke Before Fire: Sequential VLA Failure Detection for T… · 2026-12-15"
-    },
-    {
-      "t": "2026-12-16T05:01:49.194Z",
-      "level": "info",
-      "msg": "ingest arXiv · Don't Restart the Loop: Carrying State in Looped Diffusio… · 2026-12-15"
-    },
-    {
-      "t": "2026-12-16T05:01:49.194Z",
+      "t": "2026-12-16T20:17:51.371Z",
       "level": "info",
       "msg": "--- dev feed: 14 items ---"
     },
     {
-      "t": "2026-12-16T05:01:49.194Z",
+      "t": "2026-12-16T20:17:51.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · Rtings discovers TV firmware mentioning their name, used… · 2026-12-16"
+      "msg": "ingest Hacker News · The End of Anna's Archive · 2026-12-16"
     },
     {
-      "t": "2026-12-16T05:01:49.194Z",
+      "t": "2026-12-16T20:17:51.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · Researcher releases iOS zero-day after no response from A… · 2026-12-15"
+      "msg": "ingest Hacker News · Redis confirms breach: 8.4 MB of backups from 26 customer… · 2026-12-16"
     },
     {
-      "t": "2026-12-16T05:01:49.194Z",
+      "t": "2026-12-16T20:17:51.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · OpenPilot 1.0 · 2026-12-15"
+      "msg": "ingest Hacker News · Tapping Don't Allow did not stop an app from accessing ca… · 2026-12-16"
     },
     {
-      "t": "2026-12-16T05:01:49.194Z",
+      "t": "2026-12-16T20:17:51.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · Privacy and Security Notice: Health100 Personal Health Re… · 2026-12-15"
+      "msg": "ingest Hacker News · Micron and Apple expand partnership with American-made me… · 2026-12-16"
     },
     {
-      "t": "2026-12-16T05:01:49.194Z",
+      "t": "2026-12-16T20:17:51.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · We call upon Congress to protect open source and open-wei… · 2026-12-16"
+      "msg": "ingest Hacker News · SDR32 – A Modern RTL-SDR Alternative · 2026-12-16"
     },
     {
-      "t": "2026-12-16T05:01:49.194Z",
+      "t": "2026-12-16T20:17:51.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · Hospital closures cut patient mortality by shifting patie… · 2026-12-16"
+      "msg": "ingest Hacker News · LoomNano: Three tiny transformers you can train from scra… · 2026-12-16"
     },
     {
-      "t": "2026-12-16T05:01:49.194Z",
+      "t": "2026-12-16T20:17:51.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · Reverse Engineering an USB mouse (2024) · 2026-12-13"
+      "msg": "ingest Hacker News · Decoupling the Unix Dynamic Linker from the C Library · 2026-12-16"
     },
     {
-      "t": "2026-12-16T05:01:49.194Z",
+      "t": "2026-12-16T20:17:51.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · Show HN: Dedalus Machines – Putting the E back in EC2 · 2026-12-15"
+      "msg": "ingest Hacker News · Neither snow nor rain nor heat nor gloom of night: becomi… · 2026-12-14"
     },
     {
-      "t": "2026-12-16T05:01:49.194Z",
+      "t": "2026-12-16T20:17:51.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · MacKenzie Scott donates $1B to Feeding America · 2026-12-16"
+      "msg": "ingest Hacker News · Ubiquiti Introduces UniFi Remote and Hardware KVM · 2026-12-16"
     },
     {
-      "t": "2026-12-16T05:01:49.194Z",
+      "t": "2026-12-16T20:17:51.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · ZRuby: A Ruby Implementation in Zig · 2026-12-15"
+      "msg": "ingest Hacker News · Volumetric clouds in WebGL 2, rendered in real time in th… · 2026-12-16"
     },
     {
-      "t": "2026-12-16T05:01:49.194Z",
+      "t": "2026-12-16T20:17:51.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · Ask HN: Are you using your co-workers vibecoded tools? · 2026-12-15"
+      "msg": "ingest Hacker News · Missouri governor declares state of emergency over escala… · 2026-12-16"
     },
     {
-      "t": "2026-12-16T05:01:49.195Z",
+      "t": "2026-12-16T20:17:51.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · Fibmalloc, the new fastest general-purpose memory allocat… · 2026-12-15"
+      "msg": "ingest Hacker News · The visual culture of eating spaghetti · 2026-12-14"
     },
     {
-      "t": "2026-12-16T05:01:49.195Z",
+      "t": "2026-12-16T20:17:51.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · Statement on Blacklight Findings · 2026-12-15"
+      "msg": "ingest Hacker News · Show HN: A relief map you can pour water on · 2026-12-16"
     },
     {
-      "t": "2026-12-16T05:01:49.195Z",
+      "t": "2026-12-16T20:17:51.371Z",
       "level": "info",
-      "msg": "ingest Hacker News · Lyria 4: Evolving music generation into co-production · 2026-12-15"
+      "msg": "ingest Hacker News · Own Your Phone Initiative · 2026-12-16"
     },
     {
-      "t": "2026-12-16T05:01:49.195Z",
+      "t": "2026-12-16T20:17:51.371Z",
       "level": "info",
-      "msg": "publishing 42 items across 3 feeds · 1009ms"
+      "msg": "publishing 42 items across 3 feeds · 13310ms"
     }
   ],
   "feeds": {
     "security": [
+      {
+        "id": "CVE-2022-32793",
+        "title": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
+        "source": "CISA KEV",
+        "date": "2026-12-16",
+        "summary": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
+        "meta": [
+          "macOS / Apple",
+          "Apple",
+          "Patch by 2026-12-19"
+        ],
+        "flag": null
+      },
+      {
+        "id": "CVE-2022-26771",
+        "title": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
+        "source": "CISA KEV",
+        "date": "2026-12-16",
+        "summary": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
+        "meta": [
+          "macOS / Apple",
+          "Apple",
+          "Patch by 2026-12-19"
+        ],
+        "flag": null
+      },
+      {
+        "id": "CVE-2024-3157",
+        "title": "Google Chromium Out-of-Bounds Write Vulnerability",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
+        "source": "CISA KEV",
+        "date": "2026-12-16",
+        "summary": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but n…",
+        "meta": [
+          "Google / Chrome",
+          "Google",
+          "Patch by 2026-12-30"
+        ],
+        "flag": null
+      },
+      {
+        "id": "CVE-2026-41225",
+        "title": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
+        "source": "CISA KEV",
+        "date": "2026-12-16",
+        "summary": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
+        "meta": [
+          "Network edge / VPN",
+          "F5",
+          "Patch by 2026-12-19"
+        ],
+        "flag": null
+      },
+      {
+        "id": "CVE-2024-38474",
+        "title": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
+        "source": "CISA KEV",
+        "date": "2026-12-16",
+        "summary": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depe…",
+        "meta": [
+          "Web stack",
+          "Apache",
+          "Patch by 2026-12-19"
+        ],
+        "flag": null
+      },
+      {
+        "id": "CVE-2023-45648",
+        "title": "Apache Tomcat Improper Input Validation Vulnerability",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
+        "source": "CISA KEV",
+        "date": "2026-12-16",
+        "summary": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomca…",
+        "meta": [
+          "Web stack",
+          "Apache",
+          "Patch by 2026-12-19"
+        ],
+        "flag": null
+      },
+      {
+        "id": "CVE-2022-0342",
+        "title": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
+        "source": "CISA KEV",
+        "date": "2026-12-16",
+        "summary": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an…",
+        "meta": [
+          "Network edge / VPN",
+          "Zyxel",
+          "Patch by 2026-12-19"
+        ],
+        "flag": null
+      },
+      {
+        "id": "CVE-2026-142383",
+        "title": "Fortinet FortiWeb Path Traversal Vulnerability",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+        "source": "CISA KEV",
+        "date": "2026-12-16",
+        "summary": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+        "meta": [
+          "Network edge / VPN",
+          "Fortinet",
+          "Patch by 2026-12-19"
+        ],
+        "flag": null
+      },
+      {
+        "id": "CVE-2026-131524",
+        "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overfl…",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+        "source": "CISA KEV",
+        "date": "2026-12-16",
+        "summary": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+        "meta": [
+          "Network edge / VPN",
+          "Cisco",
+          "Patch by 2026-12-19"
+        ],
+        "flag": null
+      },
       {
         "id": "CVE-2026-123903",
         "title": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
@@ -358,135 +489,135 @@
           "Patch by 2026-12-12"
         ],
         "flag": null
-      },
-      {
-        "id": "CVE-2026-142748",
-        "title": "Microsoft .NET Framework Code Injection Vulnerability",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
-        "source": "CISA KEV",
-        "date": "2026-12-09",
-        "summary": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
-        "meta": [
-          "Windows",
-          "Microsoft",
-          "Patch by 2026-12-12"
-        ],
-        "flag": "RANSOMWARE"
-      },
-      {
-        "id": "CVE-2026-145717",
-        "title": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
-        "source": "CISA KEV",
-        "date": "2026-12-09",
-        "summary": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Mi…",
-        "meta": [
-          "Network edge / VPN",
-          "F5",
-          "Patch by 2026-12-12"
-        ],
-        "flag": null
-      },
-      {
-        "id": "CVE-2026-144435",
-        "title": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
-        "source": "CISA KEV",
-        "date": "2026-12-09",
-        "summary": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the…",
-        "meta": [
-          "Network edge / VPN",
-          "F5",
-          "Patch by 2026-12-23"
-        ],
-        "flag": null
-      },
-      {
-        "id": "CVE-2026-131530",
-        "title": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
-        "source": "CISA KEV",
-        "date": "2026-12-09",
-        "summary": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which…",
-        "meta": [
-          "Network edge / VPN",
-          "Cisco",
-          "Patch by 2026-12-12"
-        ],
-        "flag": null
-      },
-      {
-        "id": "CVE-2026-145693",
-        "title": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
-        "source": "CISA KEV",
-        "date": "2026-12-07",
-        "summary": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker t…",
-        "meta": [
-          "Windows",
-          "Microsoft",
-          "Patch by 2026-12-10"
-        ],
-        "flag": null
-      },
-      {
-        "id": "CVE-2026-139934",
-        "title": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
-        "source": "CISA KEV",
-        "date": "2026-12-04",
-        "summary": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
-        "meta": [
-          "Windows",
-          "Microsoft",
-          "Patch by 2026-12-07"
-        ],
-        "flag": null
-      },
-      {
-        "id": "CVE-2026-136716",
-        "title": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
-        "source": "CISA KEV",
-        "date": "2026-11-27",
-        "summary": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
-        "meta": [
-          "Web stack",
-          "Drupal",
-          "Patch by 2026-11-30"
-        ],
-        "flag": null
-      },
-      {
-        "id": "CVE-2026-103406",
-        "title": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406",
-        "source": "CISA KEV",
-        "date": "2026-11-25",
-        "summary": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID.",
-        "meta": [
-          "Network edge / VPN",
-          "Hewlett Packard Enterprise…",
-          "Patch by 2026-11-28"
-        ],
-        "flag": null
-      },
-      {
-        "id": "CVE-2026-132165",
-        "title": "Drupal Core Remote Code Execution Vulnerability",
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
-        "source": "CISA KEV",
-        "date": "2026-11-24",
-        "summary": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on the site.",
-        "meta": [
-          "Web stack",
-          "Drupal",
-          "Patch by 2026-11-27"
-        ],
-        "flag": null
       }
     ],
     "ai": [
+      {
+        "id": "hn-50924467",
+        "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+        "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+        "source": "Hacker News",
+        "date": "2026-12-16",
+        "summary": "",
+        "meta": [
+          "38 points",
+          "3 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=50924467",
+        "flag": null
+      },
+      {
+        "id": "hn-50921804",
+        "title": "AI undermines decades of research on effective problem solving",
+        "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+        "source": "Hacker News",
+        "date": "2026-12-16",
+        "summary": "",
+        "meta": [
+          "194 points",
+          "80 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=50921804",
+        "flag": null
+      },
+      {
+        "id": "hn-50920909",
+        "title": "Opensky – Open-source alternative to OpenAI Skydive",
+        "url": "https://github.com/saadkamal/opensky",
+        "source": "Hacker News",
+        "date": "2026-12-16",
+        "summary": "",
+        "meta": [
+          "297 points",
+          "84 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=50920909",
+        "flag": null
+      },
+      {
+        "id": "hn-50921788",
+        "title": "Allstate has been attacked almost continuously by AI tools",
+        "url": "https://www.allstate.com/serviceupdate",
+        "source": "Hacker News",
+        "date": "2026-12-16",
+        "summary": "",
+        "meta": [
+          "306 points",
+          "219 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=50921788",
+        "flag": null
+      },
+      {
+        "id": "hn-50921547",
+        "title": "Gemini Titanium",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "source": "Hacker News",
+        "date": "2026-12-16",
+        "summary": "",
+        "meta": [
+          "527 points",
+          "242 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=50921547",
+        "flag": null
+      },
+      {
+        "id": "hn-50921426",
+        "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+        "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+        "source": "Hacker News",
+        "date": "2026-12-16",
+        "summary": "",
+        "meta": [
+          "423 points",
+          "170 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=50921426",
+        "flag": null
+      },
+      {
+        "id": "hn-50923471",
+        "title": "Anthropic Economic Index report: Undercurrents",
+        "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+        "source": "Hacker News",
+        "date": "2026-12-16",
+        "summary": "",
+        "meta": [
+          "27 points",
+          "29 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=50923471",
+        "flag": null
+      },
+      {
+        "id": "hn-50922254",
+        "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+        "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+        "source": "Hacker News",
+        "date": "2026-12-16",
+        "summary": "",
+        "meta": [
+          "157 points",
+          "52 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=50922254",
+        "flag": null
+      },
+      {
+        "id": "hn-50921838",
+        "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+        "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+        "source": "Hacker News",
+        "date": "2026-12-16",
+        "summary": "",
+        "meta": [
+          "144 points",
+          "145 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=50921838",
+        "flag": null
+      },
       {
         "id": "hn-50914441",
         "title": "AI attack tools are making margin calls on tech debt",
@@ -495,10 +626,24 @@
         "date": "2026-12-16",
         "summary": "",
         "meta": [
-          "64 points",
-          "40 comments"
+          "473 points",
+          "271 comments"
         ],
         "discussion": "https://news.ycombinator.com/item?id=50914441",
+        "flag": null
+      },
+      {
+        "id": "hn-50924910",
+        "title": "Ask HN: What happened to Anthropic's C compiler?",
+        "url": "https://news.ycombinator.com/item?id=50924910",
+        "source": "Hacker News",
+        "date": "2026-12-16",
+        "summary": "",
+        "meta": [
+          "5 points",
+          "1 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=50924910",
         "flag": null
       },
       {
@@ -509,365 +654,236 @@
         "date": "2026-12-16",
         "summary": "",
         "meta": [
-          "67 points",
-          "23 comments"
+          "187 points",
+          "99 comments"
         ],
         "discussion": "https://news.ycombinator.com/item?id=50913660",
         "flag": null
       },
       {
-        "id": "hn-50914213",
-        "title": "GPT-6.3 Astra can guess your phone password from a video",
-        "url": "https://twitter.com/intelligence_ai/status/2132995321836052915",
+        "id": "hn-50922488",
+        "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+        "url": "https://news.ycombinator.com/item?id=50922488",
         "source": "Hacker News",
         "date": "2026-12-16",
         "summary": "",
         "meta": [
-          "7 points",
-          "1 comments"
+          "108 points",
+          "156 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=50914213",
+        "discussion": "https://news.ycombinator.com/item?id=50922488",
         "flag": null
       },
       {
-        "id": "http://arxiv.org/abs/2612.24876v1",
-        "title": "TNT: A Channel-Agnostic Transformer for Joint Sleep Staging and Arousal Detection from Any PSG Montage",
-        "url": "http://arxiv.org/abs/2612.24876v1",
-        "source": "arXiv",
+        "id": "hn-50911482",
+        "title": "Gemini Decision 2",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+        "source": "Hacker News",
         "date": "2026-12-15",
-        "summary": "Sleep disruption is an early marker of neurological disease. Automated polysomnography scoring could make sleep assessment scalable, but most existing models have three limitations: they need a fixed sensor montage, score sleep stages and events in separate or sequential pipelines, and stage sleep only in coarse 30-se…",
+        "summary": "",
         "meta": [
-          "Research",
-          "Haoyang Zeng +7"
+          "600 points",
+          "175 comments"
         ],
-        "flag": null
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.24874v1",
-        "title": "Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors",
-        "url": "http://arxiv.org/abs/2612.24874v1",
-        "source": "arXiv",
-        "date": "2026-12-15",
-        "summary": "Joint-Embedding Predictive Architectures (JEPAs) learn latent world models, yet dense predictors and isotropic regularizers absorb arbitrary rotations, leaving physical factors entangled. Recovering one factor per coordinate therefore requires both the right subspace and basis. To fix the basis without adding paramete…",
-        "meta": [
-          "Research",
-          "Carmen Wang +1"
-        ],
-        "flag": null
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.24873v1",
-        "title": "Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science",
-        "url": "http://arxiv.org/abs/2612.24873v1",
-        "source": "arXiv",
-        "date": "2026-12-15",
-        "summary": "Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should inform the next. However, current AI scientific agents largely start each investigation from scratch and have limited ability to reliably accumulate capability from their own experience. This challenge is…",
-        "meta": [
-          "Research",
-          "Chen Jin +25"
-        ],
-        "flag": null
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.24852v1",
-        "title": "FIWARE-Based Internet of Robotic Things (IoRT) Platform for Secure, Scalable, and Remote Clinical Monitoring of Neurodegenerative Patients",
-        "url": "http://arxiv.org/abs/2612.24852v1",
-        "source": "arXiv",
-        "date": "2026-12-15",
-        "summary": "The increasing prevalence of neurodegenerative diseases and the aging population demand innovative solutions for continuous patient monitoring and remote healthcare. This paper presents a FIWARE-based Internet of Robotic Things (IoRT) platform designed to enhance real-time patient monitoring, system interoperability,…",
-        "meta": [
-          "Research",
-          "Ivana Ragusa +8"
-        ],
-        "flag": null
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.24843v1",
-        "title": "The Shape of Sample Complexity in Bayesian Best-Arm Identification",
-        "url": "http://arxiv.org/abs/2612.24843v1",
-        "source": "arXiv",
-        "date": "2026-12-15",
-        "summary": "In this work we study Bayesian fixed-confidence best-arm identification. A bandit model is drawn from a known prior, and the learner wants to find its best arm with few samples, while keeping the error averaged over the prior below $δ$. We show that the number of samples depends on how much prior mass lies close to wh…",
-        "meta": [
-          "Research",
-          "Alessio Russo +1"
-        ],
-        "flag": null
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.24831v1",
-        "title": "Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with $O(1)$ GPU Memory",
-        "url": "http://arxiv.org/abs/2612.24831v1",
-        "source": "arXiv",
-        "date": "2026-12-15",
-        "summary": "Conventional key-value (KV) caches grow linearly in GPU memory with context length $T$. We introduce SpillKV, a four-tier memory architecture for hybrid recurrent-attention LLMs built on one principle: forgetting is affordable when information is recoverable. SpillKV bounds GPU memory and per-step cache reads to $O(1)…",
-        "meta": [
-          "Research",
-          "Yingming Mao +1"
-        ],
-        "flag": null
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.24829v1",
-        "title": "HROD: Hazard-Relevant Out-of-Distribution Detection via Semantic Variable Selection",
-        "url": "http://arxiv.org/abs/2612.24829v1",
-        "source": "arXiv",
-        "date": "2026-12-15",
-        "summary": "Out-of-distribution (OOD) detection based on safe expert data offers a way to identify potentially unsafe robot states without collecting hazardous demonstrations. However, conventional OOD detectors may respond to any detectable deviation from the expert-data distribution, including deviations unrelated to physical s…",
-        "meta": [
-          "Research",
-          "Ryota Ozaki +1"
-        ],
-        "flag": null
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.24826v1",
-        "title": "Plann3r: Predicting Planning Costs Grounded in 3D",
-        "url": "http://arxiv.org/abs/2612.24826v1",
-        "source": "arXiv",
-        "date": "2026-12-15",
-        "summary": "Planning paths or trajectories for robot navigation requires understanding scene geometry and traversability. Classic approaches rely on accurate 3D maps to define occupancy based planning costs. Learning-based alternatives predict planning costs either in terms of distance to goal or temporal distance between images.…",
-        "meta": [
-          "Research",
-          "Aditya Vadali +7"
-        ],
-        "flag": null
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.24822v1",
-        "title": "Hidden Confidence: Certified LLM Judgment via Adaptive Representation Search",
-        "url": "http://arxiv.org/abs/2612.24822v1",
-        "source": "arXiv",
-        "date": "2026-12-15",
-        "summary": "When a large language model (LLM) grades answers, which grades can we accept without human review? At similar levels of confidence, some grades closely match human scores while others differ sharply. Certified Adaptive Representation Search (CARS) trains several predictors to estimate this gap from the frozen model's…",
-        "meta": [
-          "Research",
-          "Yanji He +2"
-        ],
-        "flag": null
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.24820v1",
-        "title": "Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention",
-        "url": "http://arxiv.org/abs/2612.24820v1",
-        "source": "arXiv",
-        "date": "2026-12-15",
-        "summary": "Early failure detection for frozen vision-language-action (VLA) policies remains a key challenge for enabling timely intervention by upper-level robot-use agents (RUAs), as existing monitors rely on monotonic accumulation or time-varying conformal bands that drift or destabilize across unseen tasks. In contrast, seque…",
-        "meta": [
-          "Research",
-          "Guiyi Wu +2"
-        ],
-        "flag": null
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.24815v1",
-        "title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models",
-        "url": "http://arxiv.org/abs/2612.24815v1",
-        "source": "arXiv",
-        "date": "2026-12-15",
-        "summary": "Looped diffusion language models combine masked diffusion, which unmasks a sequence over many denoising steps, with looped transformers, which apply the same block of layers several times. They iterate along two axes, over denoising steps and over loop iterations within each step, and along each, more iterations buy q…",
-        "meta": [
-          "Research",
-          "Emmanouil Angelis +4"
-        ],
+        "discussion": "https://news.ycombinator.com/item?id=50911482",
         "flag": null
       }
     ],
     "dev": [
       {
-        "id": "hn-50912948",
-        "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-        "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+        "id": "hn-50924202",
+        "title": "The End of Anna's Archive",
+        "url": "https://annas-archive.gl/",
         "source": "Hacker News",
         "date": "2026-12-16",
         "summary": "",
         "meta": [
-          "367 points",
-          "78 comments"
+          "672 points",
+          "153 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=50912948",
+        "discussion": "https://news.ycombinator.com/item?id=50924202",
         "flag": null
       },
       {
-        "id": "hn-50906571",
-        "title": "Researcher releases iOS zero-day after no response from Apple",
-        "url": "https://github.com/lostfnm/hotd0g",
-        "source": "Hacker News",
-        "date": "2026-12-15",
-        "summary": "",
-        "meta": [
-          "1940 points",
-          "1000 comments"
-        ],
-        "discussion": "https://news.ycombinator.com/item?id=50906571",
-        "flag": null
-      },
-      {
-        "id": "hn-50909348",
-        "title": "OpenPilot 1.0",
-        "url": "https://blog.comma.ai/openpilot1.0/",
-        "source": "Hacker News",
-        "date": "2026-12-15",
-        "summary": "",
-        "meta": [
-          "698 points",
-          "269 comments"
-        ],
-        "discussion": "https://news.ycombinator.com/item?id=50909348",
-        "flag": null
-      },
-      {
-        "id": "hn-50910525",
-        "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-        "url": "https://www.health100.com/phr_privacy_policy",
-        "source": "Hacker News",
-        "date": "2026-12-15",
-        "summary": "",
-        "meta": [
-          "352 points",
-          "101 comments"
-        ],
-        "discussion": "https://news.ycombinator.com/item?id=50910525",
-        "flag": null
-      },
-      {
-        "id": "hn-50913048",
-        "title": "We call upon Congress to protect open source and open-weight A.I.",
-        "url": "https://openintelligence.foundation/protect-open-models/",
+        "id": "hn-50923985",
+        "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+        "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
         "source": "Hacker News",
         "date": "2026-12-16",
         "summary": "",
         "meta": [
-          "528 points",
-          "222 comments"
+          "58 points",
+          "18 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=50913048",
+        "discussion": "https://news.ycombinator.com/item?id=50923985",
         "flag": null
       },
       {
-        "id": "hn-50912733",
-        "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-        "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+        "id": "hn-50924548",
+        "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+        "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
         "source": "Hacker News",
         "date": "2026-12-16",
         "summary": "",
         "meta": [
-          "73 points",
-          "59 comments"
-        ],
-        "discussion": "https://news.ycombinator.com/item?id=50912733",
-        "flag": null
-      },
-      {
-        "id": "hn-50873534",
-        "title": "Reverse Engineering an USB mouse (2024)",
-        "url": "https://blog.lx862.com/blog/2024-05-13-reverse-engineering-a-mouse/",
-        "source": "Hacker News",
-        "date": "2026-12-13",
-        "summary": "",
-        "meta": [
-          "18 points",
+          "48 points",
           "4 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=50873534",
+        "discussion": "https://news.ycombinator.com/item?id=50924548",
         "flag": null
       },
       {
-        "id": "hn-50905886",
-        "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
-        "url": "https://news.ycombinator.com/item?id=50905886",
-        "source": "Hacker News",
-        "date": "2026-12-15",
-        "summary": "",
-        "meta": [
-          "110 points",
-          "54 comments"
-        ],
-        "discussion": "https://news.ycombinator.com/item?id=50905886",
-        "flag": null
-      },
-      {
-        "id": "hn-50914597",
-        "title": "MacKenzie Scott donates $1B to Feeding America",
-        "url": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756",
+        "id": "hn-50920167",
+        "title": "Micron and Apple expand partnership with American-made memory",
+        "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
         "source": "Hacker News",
         "date": "2026-12-16",
+        "summary": "",
+        "meta": [
+          "327 points",
+          "130 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=50920167",
+        "flag": null
+      },
+      {
+        "id": "hn-50923155",
+        "title": "SDR32 – A Modern RTL-SDR Alternative",
+        "url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
+        "source": "Hacker News",
+        "date": "2026-12-16",
+        "summary": "",
+        "meta": [
+          "51 points",
+          "14 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=50923155",
+        "flag": null
+      },
+      {
+        "id": "hn-50922922",
+        "title": "LoomNano: Three tiny transformers you can train from scratch",
+        "url": "https://github.com/kaicianflone/LoomNano",
+        "source": "Hacker News",
+        "date": "2026-12-16",
+        "summary": "",
+        "meta": [
+          "44 points",
+          "5 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=50922922",
+        "flag": null
+      },
+      {
+        "id": "hn-50919789",
+        "title": "Decoupling the Unix Dynamic Linker from the C Library",
+        "url": "https://arxiv.org/abs/2612.23815",
+        "source": "Hacker News",
+        "date": "2026-12-16",
+        "summary": "",
+        "meta": [
+          "181 points",
+          "63 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=50919789",
+        "flag": null
+      },
+      {
+        "id": "hn-50897442",
+        "title": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
+        "url": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/",
+        "source": "Hacker News",
+        "date": "2026-12-14",
         "summary": "",
         "meta": [
           "33 points",
-          "13 comments"
+          "10 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=50914597",
+        "discussion": "https://news.ycombinator.com/item?id=50897442",
         "flag": null
       },
       {
-        "id": "hn-50906148",
-        "title": "ZRuby: A Ruby Implementation in Zig",
-        "url": "https://github.com/tenderlove/zruby",
+        "id": "hn-50918356",
+        "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+        "url": "https://blog.ui.com/article/introducing-unifi-remote",
         "source": "Hacker News",
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "summary": "",
         "meta": [
-          "226 points",
-          "41 comments"
+          "242 points",
+          "101 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=50906148",
+        "discussion": "https://news.ycombinator.com/item?id=50918356",
         "flag": null
       },
       {
-        "id": "hn-50908326",
-        "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-        "url": "https://news.ycombinator.com/item?id=50908326",
+        "id": "hn-50917360",
+        "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+        "url": "https://cloud-lab-lovis.vercel.app",
         "source": "Hacker News",
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "summary": "",
         "meta": [
-          "277 points",
-          "238 comments"
+          "405 points",
+          "80 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=50908326",
+        "discussion": "https://news.ycombinator.com/item?id=50917360",
         "flag": null
       },
       {
-        "id": "hn-50907779",
-        "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-        "url": "https://github.com/rfgplk/fibmalloc",
+        "id": "hn-50924605",
+        "title": "Missouri governor declares state of emergency over escalating cyber threats",
+        "url": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further",
         "source": "Hacker News",
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "summary": "",
         "meta": [
-          "157 points",
-          "48 comments"
+          "62 points",
+          "22 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=50907779",
+        "discussion": "https://news.ycombinator.com/item?id=50924605",
         "flag": null
       },
       {
-        "id": "hn-50910904",
-        "title": "Statement on Blacklight Findings",
-        "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+        "id": "hn-50890854",
+        "title": "The visual culture of eating spaghetti",
+        "url": "https://www.europeana.eu/en/stories/the-visual-culture-of-eating-spaghetti",
         "source": "Hacker News",
-        "date": "2026-12-15",
+        "date": "2026-12-14",
         "summary": "",
         "meta": [
-          "84 points",
-          "24 comments"
+          "36 points",
+          "6 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=50910904",
+        "discussion": "https://news.ycombinator.com/item?id=50890854",
         "flag": null
       },
       {
-        "id": "hn-50908817",
-        "title": "Lyria 4: Evolving music generation into co-production",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+        "id": "hn-50924255",
+        "title": "Show HN: A relief map you can pour water on",
+        "url": "https://tactile.earth/cloudburst/",
         "source": "Hacker News",
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "summary": "",
         "meta": [
-          "86 points",
-          "88 comments"
+          "21 points",
+          "5 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=50908817",
+        "discussion": "https://news.ycombinator.com/item?id=50924255",
+        "flag": null
+      },
+      {
+        "id": "hn-50925154",
+        "title": "Own Your Phone Initiative",
+        "url": "https://www.ownyourphone.org/",
+        "source": "Hacker News",
+        "date": "2026-12-16",
+        "summary": "",
+        "meta": [
+          "5 points",
+          "0 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=50925154",
         "flag": null
       }
     ]
