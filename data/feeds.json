@@ -1,285 +1,285 @@
 {
-  "generatedAt": "2026-12-30T18:27:02.397Z",
+  "generatedAt": "2026-12-31T18:45:40.780Z",
   "log": [
     {
-      "t": "2026-12-30T18:27:01.474Z",
+      "t": "2026-12-31T18:45:39.670Z",
       "level": "info",
       "msg": "signal refresh started"
     },
     {
-      "t": "2026-12-30T18:27:01.479Z",
+      "t": "2026-12-31T18:45:39.673Z",
       "level": "info",
       "msg": "GET hacker-news.firebaseio.com/v0/topstories.json"
     },
     {
-      "t": "2026-12-30T18:27:01.655Z",
+      "t": "2026-12-31T18:45:39.950Z",
       "level": "info",
       "msg": "HTTP 200 · resolving top 60 story ids in batches of 10"
     },
     {
-      "t": "2026-12-30T18:27:01.969Z",
+      "t": "2026-12-31T18:45:40.347Z",
       "level": "info",
-      "msg": "60 of 60 resolved to usable stories · 490ms"
+      "msg": "60 of 60 resolved to usable stories · 674ms"
     },
     {
-      "t": "2026-12-30T18:27:01.970Z",
+      "t": "2026-12-31T18:45:40.348Z",
       "level": "info",
       "msg": "GET cisa.gov/feeds/known_exploited_vulnerabilities.json"
     },
     {
-      "t": "2026-12-30T18:27:02.102Z",
+      "t": "2026-12-31T18:45:40.616Z",
       "level": "info",
-      "msg": "HTTP 200 · catalog holds 1882 CVEs · 132ms"
+      "msg": "HTTP 200 · catalog holds 1883 CVEs · 268ms"
     },
     {
-      "t": "2026-12-30T18:27:02.107Z",
+      "t": "2026-12-31T18:45:40.618Z",
       "level": "info",
-      "msg": "fleet filter: 1076 of 1882 touch managed platforms"
+      "msg": "fleet filter: 1076 of 1883 touch managed platforms"
     },
     {
-      "t": "2026-12-30T18:27:02.113Z",
+      "t": "2026-12-31T18:45:40.623Z",
       "level": "info",
       "msg": "GET export.arxiv.org/api/query cat:cs.AI OR cat:cs.LG"
     },
     {
-      "t": "2026-12-30T18:27:02.395Z",
+      "t": "2026-12-31T18:45:40.779Z",
       "level": "info",
-      "msg": "HTTP 200 · 33,087 bytes of Atom XML · 282ms"
+      "msg": "HTTP 200 · 32,291 bytes of Atom XML · 156ms"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
-      "msg": "topic split: 8 AI stories, 52 general dev"
+      "msg": "topic split: 11 AI stories, 49 general dev"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
       "msg": "--- security feed: 14 items ---"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
       "msg": "ingest CISA KEV · Broadcom VMware vCenter OS Command Injection Vulnerability · 2026-12-30"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
       "msg": "ingest CISA KEV · SonicWall SMA1000 Appliances Authentication Bypass Using… · 2026-12-28"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
       "msg": "ingest CISA KEV · Apple iOS and iPadOS SQL Injection Vulnerability · 2026-12-22"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
       "msg": "ingest CISA KEV · Drupal Core Missing Authorization Vulnerability · 2026-12-17"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
       "msg": "ingest CISA KEV · Apple Multiple Products Out-of-Bounds Write Vulnerability · 2026-12-16"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
       "msg": "ingest CISA KEV · Apple Multiple Products Out-of-Bounds Write Vulnerability · 2026-12-16"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
       "msg": "ingest CISA KEV · Google Chromium Out-of-Bounds Write Vulnerability · 2026-12-16"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
       "msg": "ingest CISA KEV · F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability · 2026-12-16"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
       "msg": "ingest CISA KEV · Apache HTTP Server Improper Encoding or Escaping of Outpu… · 2026-12-16"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
       "msg": "ingest CISA KEV · Apache Tomcat Improper Input Validation Vulnerability · 2026-12-16"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
       "msg": "ingest CISA KEV · Zyxel Multiple Firewalls Improper Authentication Vulnerab… · 2026-12-16"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
       "msg": "ingest CISA KEV · Fortinet FortiWeb Path Traversal Vulnerability · 2026-12-16"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
       "msg": "ingest CISA KEV · Cisco Secure Firewall Adaptive Security Appliance (ASA) S… · 2026-12-16"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
       "msg": "ingest CISA KEV · Microsoft Windows Out-of-bounds Read Vulnerability · 2026-12-16"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
       "msg": "--- ai feed: 14 items ---"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
-      "msg": "ingest Hacker News · How LLMs work, an intuitive and visual guide · 2026-12-30"
+      "msg": "ingest Hacker News · Claude Sift Beacon Evidence · 2026-12-31"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
-      "msg": "ingest Hacker News · Beating Neural Nets with Code · 2026-12-30"
+      "msg": "ingest Hacker News · \"Good Enough\" Local Inference on Mac · 2026-12-31"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
-      "msg": "ingest Hacker News · Claude Opus 5.6 silently sabotaged project over its own e… · 2026-12-30"
+      "msg": "ingest Hacker News · Claude sent plaintext chat titles to third-party tracker… · 2026-12-31"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
-      "msg": "ingest Hacker News · Spain arrests man suspected of AI-powered cyberattack on… · 2026-12-30"
+      "msg": "ingest Hacker News · Unrequested \"safety\" changes by Claude · 2026-12-31"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
-      "msg": "ingest Hacker News · Meta AI boss apologises for using slur and calling humans… · 2026-12-30"
+      "msg": "ingest Hacker News · OpenAI Lost More Money in 3 Months Than Anthropic Has in… · 2026-12-31"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
-      "msg": "ingest Hacker News · Show HN: Hack is now optimized for iPhone Duo, plus toggl… · 2026-12-30"
+      "msg": "ingest Hacker News · Sri Lankan 'academy' trains hundreds to flood Britain wit… · 2026-12-31"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
-      "msg": "ingest Hacker News · Claude is refusing to do a ton of math now · 2026-12-30"
+      "msg": "ingest Hacker News · Anthropic is f***ing done · 2026-12-31"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
-      "msg": "ingest arXiv · Bridging Perceptual and Analytic Dynamics via Function Al… · 2026-12-29"
+      "msg": "ingest Hacker News · I'm a Nurse. This Is What I Wish Patients Knew About AI M… · 2026-12-31"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
-      "msg": "ingest arXiv · Toner: Improving Muon and AdamW with Input Geometry · 2026-12-29"
+      "msg": "ingest Hacker News · California outlaws free AI tools that won't tag your pict… · 2026-12-31"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
-      "msg": "ingest arXiv · Which Interventions Leave the Training Set? Guidance and… · 2026-12-29"
+      "msg": "ingest arXiv · AnthroVLA: Towards Human-Like Whole-Body Intelligence · 2026-12-30"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
-      "msg": "ingest arXiv · Selection Regret: Validating Automatic Evaluators for Rob… · 2026-12-29"
+      "msg": "ingest arXiv · In-context calibration enables universal motor decoding a… · 2026-12-30"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
-      "msg": "ingest arXiv · Towards a Universal Sequence Embedding: A Multi-Domain, M… · 2026-12-29"
+      "msg": "ingest arXiv · Threat Protection Configuration for AI-Assisted Programmi… · 2026-12-30"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
-      "msg": "ingest arXiv · Poisson Limits of Bernoulli Bandits · 2026-12-29"
+      "msg": "ingest arXiv · Weight-Space 3D Object Localization on Real-World NeRFs · 2026-12-30"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
-      "msg": "ingest arXiv · WoRV-0: Native Robot Control with Memory and Reasoning fr… · 2026-12-29"
+      "msg": "ingest arXiv · Steering and certified editing with nearest prototypes · 2026-12-30"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
       "msg": "--- dev feed: 14 items ---"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
-      "msg": "ingest Hacker News · Ladybird is now available for Windows · 2026-12-30"
+      "msg": "ingest Hacker News · ChatGPT Desktop uploads local code with training and anal… · 2026-12-31"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
-      "msg": "ingest Hacker News · Embracing USB-C · 2026-12-30"
+      "msg": "ingest Hacker News · Most frontier labs are tracking you, and you cannot stop… · 2026-12-31"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
-      "msg": "ingest Hacker News · IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to… · 2026-12-30"
+      "msg": "ingest Hacker News · Nimony 6.0.0 – The final evolution of Nim · 2026-12-31"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
-      "msg": "ingest Hacker News · Ask HN: Is requiring Full Disk Access for a coding test n… · 2026-12-28"
+      "msg": "ingest Hacker News · Niri 26.12 Released · 2026-12-31"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
-      "msg": "ingest Hacker News · Show HN: Websites that closed for the holidays for securi… · 2026-12-30"
+      "msg": "ingest Hacker News · Performance Prompts · 2026-12-31"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
-      "msg": "ingest Hacker News · Software Isn't Having a Comeback. Cybersecurity Is · 2026-12-30"
+      "msg": "ingest Hacker News · Tell HN: Happy New Year · 2026-12-31"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
-      "msg": "ingest Hacker News · Fingerprinting the Terminally Online: Lies, Damned Lies,… · 2026-12-30"
+      "msg": "ingest Hacker News · Show HN: Raxis – I rebuilt PyTorch's core to understand h… · 2026-12-30"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
-      "msg": "ingest Hacker News · Shrooms.md – recreational drugs for your agent · 2026-12-30"
+      "msg": "ingest Hacker News · US enacts first law banning prediction market contracts t… · 2026-12-31"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
-      "msg": "ingest Hacker News · Who Gets the Moon's Radio Spectrum? · 2026-12-30"
+      "msg": "ingest Hacker News · 9,502 programming languages in one self-reproducing loop · 2026-12-31"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
-      "msg": "ingest Hacker News · A 26-year-old glibc bug that gives you root without a pas… · 2026-12-29"
+      "msg": "ingest Hacker News · Chromium, The open-source web browser Google Chrome is bu… · 2026-12-31"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
-      "msg": "ingest Hacker News · 'I'd like to speak to a human.' In California, that will… · 2026-12-30"
+      "msg": "ingest Hacker News · Foldnano: Extensible open web platform for DNA nanostruct… · 2026-12-29"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
-      "msg": "ingest Hacker News · A Rare Portrait of the New York Times Newsroom on the Nig… · 2026-12-27"
+      "msg": "ingest Hacker News · Goodbye EC-256 · 2026-12-31"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
-      "msg": "ingest Hacker News · SectorC: A C Compiler that fits in the 512 byte boot sect… · 2026-12-29"
+      "msg": "ingest Hacker News · Nice Plaintext Formats · 2026-12-29"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
-      "msg": "ingest Hacker News · We studied the passwords everyone picks. Here's what we'd… · 2026-12-30"
+      "msg": "ingest Hacker News · Cryptographic Algorithm Transitions · 2026-12-30"
     },
     {
-      "t": "2026-12-30T18:27:02.397Z",
+      "t": "2026-12-31T18:45:40.780Z",
       "level": "info",
-      "msg": "publishing 42 items across 3 feeds · 923ms"
+      "msg": "publishing 42 items across 3 feeds · 1110ms"
     }
   ],
   "feeds": {
@@ -483,390 +483,392 @@
     ],
     "ai": [
       {
-        "id": "hn-51120884",
-        "title": "How LLMs work, an intuitive and visual guide",
-        "url": "https://www.jonathanlhuang.com/llms/",
+        "id": "hn-51130170",
+        "title": "Claude Sift Beacon Evidence",
+        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
         "source": "Hacker News",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "summary": "",
         "meta": [
-          "202 points",
-          "25 comments"
+          "1237 points",
+          "414 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=51120884",
+        "discussion": "https://news.ycombinator.com/item?id=51130170",
         "flag": null
       },
       {
-        "id": "hn-51115249",
-        "title": "Beating Neural Nets with Code",
-        "url": "https://trinkle23897.github.io/beating-neural-nets/",
+        "id": "hn-51132881",
+        "title": "\"Good Enough\" Local Inference on Mac",
+        "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
         "source": "Hacker News",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "summary": "",
         "meta": [
-          "266 points",
-          "86 comments"
+          "157 points",
+          "100 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=51115249",
+        "discussion": "https://news.ycombinator.com/item?id=51132881",
         "flag": null
       },
       {
-        "id": "hn-51114459",
-        "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-        "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+        "id": "hn-51134890",
+        "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+        "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
         "source": "Hacker News",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "summary": "",
         "meta": [
-          "1215 points",
-          "521 comments"
+          "86 points",
+          "9 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=51114459",
+        "discussion": "https://news.ycombinator.com/item?id=51134890",
         "flag": null
       },
       {
-        "id": "hn-51120164",
-        "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
-        "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+        "id": "hn-51132673",
+        "title": "Unrequested \"safety\" changes by Claude",
+        "url": "https://claude-safety-audit.hambonethewise.workers.dev",
         "source": "Hacker News",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "summary": "",
         "meta": [
-          "49 points",
-          "26 comments"
-        ],
-        "discussion": "https://news.ycombinator.com/item?id=51120164",
-        "flag": null
-      },
-      {
-        "id": "hn-51121343",
-        "title": "Meta AI boss apologises for using slur and calling humans 'stupid'",
-        "url": "https://www.bbc.com/news/articles/c6877pgrel7jo",
-        "source": "Hacker News",
-        "date": "2026-12-30",
-        "summary": "",
-        "meta": [
-          "10 points",
-          "1 comments"
-        ],
-        "discussion": "https://news.ycombinator.com/item?id=51121343",
-        "flag": null
-      },
-      {
-        "id": "hn-51121498",
-        "title": "Show HN: Hack is now optimized for iPhone Duo, plus toggle to block AI posts",
-        "url": "https://news.ycombinator.com/item?id=51121498",
-        "source": "Hacker News",
-        "date": "2026-12-30",
-        "summary": "",
-        "meta": [
-          "4 points",
-          "0 comments"
-        ],
-        "discussion": "https://news.ycombinator.com/item?id=51121498",
-        "flag": null
-      },
-      {
-        "id": "hn-51117896",
-        "title": "Claude is refusing to do a ton of math now",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-        "source": "Hacker News",
-        "date": "2026-12-30",
-        "summary": "",
-        "meta": [
-          "67 points",
+          "83 points",
           "19 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=51117896",
+        "discussion": "https://news.ycombinator.com/item?id=51132673",
         "flag": null
       },
       {
-        "id": "http://arxiv.org/abs/2612.47187v1",
-        "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
-        "url": "http://arxiv.org/abs/2612.47187v1",
+        "id": "hn-51133791",
+        "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+        "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+        "source": "Hacker News",
+        "date": "2026-12-31",
+        "summary": "",
+        "meta": [
+          "165 points",
+          "168 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=51133791",
+        "flag": null
+      },
+      {
+        "id": "hn-51130327",
+        "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+        "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+        "source": "Hacker News",
+        "date": "2026-12-31",
+        "summary": "",
+        "meta": [
+          "431 points",
+          "448 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=51130327",
+        "flag": null
+      },
+      {
+        "id": "hn-51136327",
+        "title": "Anthropic is f***ing done",
+        "url": "https://twitter.com/atmoio/status/2138267028167467154",
+        "source": "Hacker News",
+        "date": "2026-12-31",
+        "summary": "",
+        "meta": [
+          "17 points",
+          "1 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=51136327",
+        "flag": null
+      },
+      {
+        "id": "hn-51136429",
+        "title": "I'm a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+        "url": "https://theconversation.com/ai-scribes-are-coming-to-your-hospital-bedside-raising-questions-about-privacy-accuracy-and-consent-297118",
+        "source": "Hacker News",
+        "date": "2026-12-31",
+        "summary": "",
+        "meta": [
+          "5 points",
+          "0 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=51136429",
+        "flag": null
+      },
+      {
+        "id": "hn-51129875",
+        "title": "California outlaws free AI tools that won't tag your pictures",
+        "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+        "source": "Hacker News",
+        "date": "2026-12-31",
+        "summary": "",
+        "meta": [
+          "177 points",
+          "95 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=51129875",
+        "flag": null
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.49157v1",
+        "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+        "url": "http://arxiv.org/abs/2612.49157v1",
         "source": "arXiv",
-        "date": "2026-12-29",
-        "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared spac…",
+        "date": "2026-12-30",
+        "summary": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to…",
         "meta": [
           "Research",
-          "Yuxuan Wu +1"
+          "Xuchuan Chen +13"
         ],
         "flag": null
       },
       {
-        "id": "http://arxiv.org/abs/2612.47176v1",
-        "title": "Toner: Improving Muon and AdamW with Input Geometry",
-        "url": "http://arxiv.org/abs/2612.47176v1",
+        "id": "http://arxiv.org/abs/2612.49156v1",
+        "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+        "url": "http://arxiv.org/abs/2612.49156v1",
         "source": "arXiv",
-        "date": "2026-12-29",
-        "summary": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight preconditioning rule that uses each layer'…",
+        "date": "2026-12-30",
+        "summary": "Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subject, task or session changes. Here we int…",
         "meta": [
           "Research",
-          "Mohamad Amin Mohamadi +3"
+          "Mu Nan +9"
         ],
         "flag": null
       },
       {
-        "id": "http://arxiv.org/abs/2612.47173v1",
-        "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
-        "url": "http://arxiv.org/abs/2612.47173v1",
+        "id": "http://arxiv.org/abs/2612.49152v1",
+        "title": "Threat Protection Configuration for AI-Assisted Programming",
+        "url": "http://arxiv.org/abs/2612.49152v1",
         "source": "arXiv",
-        "date": "2026-12-29",
-        "summary": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of this field, by label noise, classifier-free guidance or compositional generation, move its endpoints off the training se…",
+        "date": "2026-12-30",
+        "summary": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with little effort, even when longer-term g…",
         "meta": [
           "Research",
-          "Khoi Tran +2"
+          "Chao Zhang +1"
         ],
         "flag": null
       },
       {
-        "id": "http://arxiv.org/abs/2612.47170v1",
-        "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
-        "url": "http://arxiv.org/abs/2612.47170v1",
+        "id": "http://arxiv.org/abs/2612.49149v1",
+        "title": "Weight-Space 3D Object Localization on Real-World NeRFs",
+        "url": "http://arxiv.org/abs/2612.49149v1",
         "source": "arXiv",
-        "date": "2026-12-29",
-        "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce a decision-level audit. It reports the…",
+        "date": "2026-12-30",
+        "summary": "We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stores axis-aligned feature planes (mipmaps) that preserve spatial locality. Adapted image-based encoders can use these mip…",
         "meta": [
           "Research",
-          "Dongda Li +1"
+          "Azeez Abdikarim +2"
         ],
         "flag": null
       },
       {
-        "id": "http://arxiv.org/abs/2612.47169v1",
-        "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
-        "url": "http://arxiv.org/abs/2612.47169v1",
+        "id": "http://arxiv.org/abs/2612.49148v1",
+        "title": "Steering and certified editing with nearest prototypes",
+        "url": "http://arxiv.org/abs/2612.49148v1",
         "source": "arXiv",
-        "date": "2026-12-29",
-        "summary": "Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrained encoder can serve multiple downstream tasks. The focus on individual domains also limits comparisons of SSL objectiv…",
+        "date": "2026-12-30",
+        "summary": "Editing a fact in a language model, or steering its hidden states, can disturb answers that should stay the same. We limit this with a few stored points in the model's representation space, called prototypes. To edit a fact, we store points for its subject and a vector that brings out the new answer. A vector is added…",
         "meta": [
           "Research",
-          "Egor Surkov +11"
-        ],
-        "flag": null
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.47167v1",
-        "title": "Poisson Limits of Bernoulli Bandits",
-        "url": "http://arxiv.org/abs/2612.47167v1",
-        "source": "arXiv",
-        "date": "2026-12-29",
-        "summary": "We study Bernoulli bandits in the ``hard luck'' parameter regime, where the success probabilities are small across actions and contexts, and the time horizon scales inversely with the success probability level. In this regime, we show that the process-level dynamics of a broad class of randomized policies in a discret…",
-        "meta": [
-          "Research",
-          "Wenjia Ba +3"
-        ],
-        "flag": null
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.47164v1",
-        "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-        "url": "http://arxiv.org/abs/2612.47164v1",
-        "source": "arXiv",
-        "date": "2026-12-29",
-        "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM t…",
-        "meta": [
-          "Research",
-          "Suhwan Choi +14"
+          "Akshay Balsubramani"
         ],
         "flag": null
       }
     ],
     "dev": [
       {
-        "id": "hn-51120999",
-        "title": "Ladybird is now available for Windows",
-        "url": "https://ladybird.org/posts/windows-alpha/",
+        "id": "hn-51133672",
+        "title": "ChatGPT Desktop uploads local code with training and analytics off",
+        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
         "source": "Hacker News",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "summary": "",
         "meta": [
-          "364 points",
-          "137 comments"
+          "891 points",
+          "333 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=51120999",
+        "discussion": "https://news.ycombinator.com/item?id=51133672",
         "flag": null
       },
       {
-        "id": "hn-51121362",
-        "title": "Embracing USB-C",
-        "url": "https://chuck.is/usb-c/",
+        "id": "hn-51135759",
+        "title": "Most frontier labs are tracking you, and you cannot stop them",
+        "url": "https://awfulaitools.com/blog",
         "source": "Hacker News",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "summary": "",
         "meta": [
-          "79 points",
-          "20 comments"
+          "232 points",
+          "102 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=51121362",
+        "discussion": "https://news.ycombinator.com/item?id=51135759",
         "flag": null
       },
       {
-        "id": "hn-51121758",
-        "title": "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave",
-        "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+        "id": "hn-51135159",
+        "title": "Nimony 6.0.0 – The final evolution of Nim",
+        "url": "https://nimony.org/version_6_0_0.html",
         "source": "Hacker News",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "summary": "",
         "meta": [
-          "30 points",
-          "3 comments"
+          "73 points",
+          "13 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=51121758",
+        "discussion": "https://news.ycombinator.com/item?id=51135159",
         "flag": null
       },
       {
-        "id": "hn-51090202",
-        "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-        "url": "https://news.ycombinator.com/item?id=51090202",
+        "id": "hn-51133629",
+        "title": "Niri 26.12 Released",
+        "url": "https://lwn.net/Articles/1117144/",
         "source": "Hacker News",
-        "date": "2026-12-28",
+        "date": "2026-12-31",
         "summary": "",
         "meta": [
-          "917 points",
-          "637 comments"
+          "116 points",
+          "60 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=51090202",
+        "discussion": "https://news.ycombinator.com/item?id=51133629",
         "flag": null
       },
       {
-        "id": "hn-51117176",
-        "title": "Show HN: Websites that closed for the holidays for security reasons",
-        "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+        "id": "hn-51131787",
+        "title": "Performance Prompts",
+        "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
         "source": "Hacker News",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "summary": "",
         "meta": [
-          "300 points",
-          "183 comments"
-        ],
-        "discussion": "https://news.ycombinator.com/item?id=51117176",
-        "flag": null
-      },
-      {
-        "id": "hn-51121682",
-        "title": "Software Isn't Having a Comeback. Cybersecurity Is",
-        "url": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/",
-        "source": "Hacker News",
-        "date": "2026-12-30",
-        "summary": "",
-        "meta": [
-          "14 points",
-          "9 comments"
-        ],
-        "discussion": "https://news.ycombinator.com/item?id=51121682",
-        "flag": null
-      },
-      {
-        "id": "hn-51118740",
-        "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-        "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-        "source": "Hacker News",
-        "date": "2026-12-30",
-        "summary": "",
-        "meta": [
-          "130 points",
+          "202 points",
           "34 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=51118740",
+        "discussion": "https://news.ycombinator.com/item?id=51131787",
         "flag": null
       },
       {
-        "id": "hn-51120843",
-        "title": "Shrooms.md – recreational drugs for your agent",
-        "url": "https://github.com/xraymemory/shrooms.md",
+        "id": "hn-51130763",
+        "title": "Tell HN: Happy New Year",
+        "url": "https://news.ycombinator.com/item?id=51130763",
+        "source": "Hacker News",
+        "date": "2026-12-31",
+        "summary": "",
+        "meta": [
+          "522 points",
+          "193 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=51130763",
+        "flag": null
+      },
+      {
+        "id": "hn-51119028",
+        "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
+        "url": "https://github.com/pgmesa/raxis",
         "source": "Hacker News",
         "date": "2026-12-30",
         "summary": "",
         "meta": [
-          "68 points",
-          "14 comments"
+          "22 points",
+          "0 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=51120843",
+        "discussion": "https://news.ycombinator.com/item?id=51119028",
         "flag": null
       },
       {
-        "id": "hn-51119713",
-        "title": "Who Gets the Moon's Radio Spectrum?",
-        "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+        "id": "hn-51133483",
+        "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+        "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
         "source": "Hacker News",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "summary": "",
         "meta": [
-          "52 points",
-          "9 comments"
+          "216 points",
+          "152 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=51119713",
+        "discussion": "https://news.ycombinator.com/item?id=51133483",
         "flag": null
       },
       {
-        "id": "hn-51109070",
-        "title": "A 26-year-old glibc bug that gives you root without a password",
-        "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+        "id": "hn-51132740",
+        "title": "9,502 programming languages in one self-reproducing loop",
+        "url": "https://ghuntley.com/quine/",
+        "source": "Hacker News",
+        "date": "2026-12-31",
+        "summary": "",
+        "meta": [
+          "118 points",
+          "77 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=51132740",
+        "flag": null
+      },
+      {
+        "id": "hn-51129807",
+        "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+        "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+        "source": "Hacker News",
+        "date": "2026-12-31",
+        "summary": "",
+        "meta": [
+          "216 points",
+          "65 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=51129807",
+        "flag": null
+      },
+      {
+        "id": "hn-51102564",
+        "title": "Foldnano: Extensible open web platform for DNA nanostructure design",
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775071v2",
         "source": "Hacker News",
         "date": "2026-12-29",
         "summary": "",
         "meta": [
-          "1354 points",
-          "598 comments"
+          "8 points",
+          "0 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=51109070",
+        "discussion": "https://news.ycombinator.com/item?id=51102564",
         "flag": null
       },
       {
-        "id": "hn-51119124",
-        "title": "'I'd like to speak to a human.' In California, that will soon be a right",
-        "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+        "id": "hn-51132170",
+        "title": "Goodbye EC-256",
+        "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
         "source": "Hacker News",
-        "date": "2026-12-30",
-        "summary": "",
-        "meta": [
-          "280 points",
-          "159 comments"
-        ],
-        "discussion": "https://news.ycombinator.com/item?id=51119124",
-        "flag": null
-      },
-      {
-        "id": "hn-51077779",
-        "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
-        "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
-        "source": "Hacker News",
-        "date": "2026-12-27",
-        "summary": "",
-        "meta": [
-          "125 points",
-          "79 comments"
-        ],
-        "discussion": "https://news.ycombinator.com/item?id=51077779",
-        "flag": null
-      },
-      {
-        "id": "hn-51104448",
-        "title": "SectorC: A C Compiler that fits in the 512 byte boot sector",
-        "url": "https://github.com/xorvoid/sectorc",
-        "source": "Hacker News",
-        "date": "2026-12-29",
+        "date": "2026-12-31",
         "summary": "",
         "meta": [
           "70 points",
-          "7 comments"
+          "37 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=51104448",
+        "discussion": "https://news.ycombinator.com/item?id=51132170",
         "flag": null
       },
       {
-        "id": "hn-51122040",
-        "title": "We studied the passwords everyone picks. Here's what we'd pick instead",
-        "url": "https://totemkeys.com/password-patterns/",
+        "id": "hn-51104900",
+        "title": "Nice Plaintext Formats",
+        "url": "https://aartaka.me/plaintext-formats.html",
+        "source": "Hacker News",
+        "date": "2026-12-29",
+        "summary": "",
+        "meta": [
+          "67 points",
+          "23 comments"
+        ],
+        "discussion": "https://news.ycombinator.com/item?id=51104900",
+        "flag": null
+      },
+      {
+        "id": "hn-51125724",
+        "title": "Cryptographic Algorithm Transitions",
+        "url": "https://csrc.nist.gov/projects/crypto-transitions",
         "source": "Hacker News",
         "date": "2026-12-30",
         "summary": "",
         "meta": [
-          "4 points",
-          "2 comments"
+          "687 points",
+          "428 comments"
         ],
-        "discussion": "https://news.ycombinator.com/item?id=51122040",
+        "discussion": "https://news.ycombinator.com/item?id=51125724",
         "flag": null
       }
     ]
